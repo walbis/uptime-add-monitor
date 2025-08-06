@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:uptime-kuma-api.readthedocs.io)",
+      "Bash(python:*)",
+      "Bash(dir)",
+      "Bash(where python)",
+      "Bash(C:UsersberkaAppDataLocalMicrosoftWindowsAppspython.exe --version)"
+    ],
+    "deny": []
+  }
+}

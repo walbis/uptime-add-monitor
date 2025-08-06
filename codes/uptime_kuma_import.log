@@ -1,0 +1,657 @@
+2025-08-06 20:45:27,144 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:45:27,151 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502327.1428852 HTTP/1.1" 200 118
+2025-08-06 20:45:27,197 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:45:27,254 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 20:45:27,255 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:46:47,963 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:46:47,969 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502407.9621613 HTTP/1.1" 200 118
+2025-08-06 20:46:48,032 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:46:48,088 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:46:48,298 - INFO - Loaded 0 existing monitors
+2025-08-06 20:46:48,298 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:46:48,298 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 20:46:48,420 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:46:48,422 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:47:05,384 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:47:05,392 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502425.383775 HTTP/1.1" 200 118
+2025-08-06 20:47:05,447 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:47:05,505 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:47:05,715 - INFO - Loaded 0 existing monitors
+2025-08-06 20:47:05,716 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:05,716 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 20:47:05,831 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:05,832 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:47:17,837 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:47:17,845 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502437.8369179 HTTP/1.1" 200 118
+2025-08-06 20:47:17,889 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:47:17,946 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:47:18,157 - INFO - Loaded 0 existing monitors
+2025-08-06 20:47:18,157 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:18,157 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 20:47:18,274 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:18,276 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:47:45,162 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:47:45,169 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502465.1613545 HTTP/1.1" 200 118
+2025-08-06 20:47:45,216 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:47:45,271 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:47:45,482 - INFO - Loaded 0 existing monitors
+2025-08-06 20:47:45,482 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:45,482 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 20:47:45,602 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:45,603 - INFO - Row 2: Would create monitor 'tanka-api-6443-URL' (dry run)
+2025-08-06 20:47:45,603 - INFO - Row 3: Would create monitor 'tanka-api-6443-IP' (dry run)
+2025-08-06 20:47:45,603 - INFO - Row 4: Would create monitor 'tanka-api-6443-URLtoIP' (dry run)
+2025-08-06 20:47:45,603 - INFO - Row 5: Would create monitor 'tanka-apps-443-URL' (dry run)
+2025-08-06 20:47:45,603 - INFO - Row 6: Would create monitor 'tanka-apps-443-IP' (dry run)
+2025-08-06 20:47:45,604 - INFO - Row 7: Would create monitor 'tanka-apps-443-URLtoIP' (dry run)
+2025-08-06 20:47:45,604 - ERROR - Unexpected error: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
+2025-08-06 20:47:45,605 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:47:52,047 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:47:52,053 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502472.0460277 HTTP/1.1" 200 118
+2025-08-06 20:47:52,099 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:47:52,156 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:47:52,367 - INFO - Loaded 0 existing monitors
+2025-08-06 20:47:52,367 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:52,485 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:47:52,486 - ERROR - Row 2: Error creating monitor 'tanka-api-6443-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,486 - ERROR - Row 3: Error creating monitor 'tanka-api-6443-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,486 - ERROR - Row 4: Error creating monitor 'tanka-api-6443-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,486 - ERROR - Row 5: Error creating monitor 'tanka-apps-443-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,487 - ERROR - Row 6: Error creating monitor 'tanka-apps-443-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,487 - ERROR - Row 7: Error creating monitor 'tanka-apps-443-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 20:47:52,487 - ERROR - Unexpected error: 'charmap' codec can't encode character '\u2717' in position 2: character maps to <undefined>
+2025-08-06 20:47:52,488 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:48:12,093 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:48:12,100 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502492.0923612 HTTP/1.1" 200 118
+2025-08-06 20:48:12,162 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:48:12,217 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:48:12,428 - INFO - Loaded 0 existing monitors
+2025-08-06 20:48:12,428 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:48:12,543 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:48:12,544 - ERROR - Row 2: Error creating monitor 'tanka-api-6443-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,544 - ERROR - Row 3: Error creating monitor 'tanka-api-6443-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,544 - ERROR - Row 4: Error creating monitor 'tanka-api-6443-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,544 - ERROR - Row 5: Error creating monitor 'tanka-apps-443-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,544 - ERROR - Row 6: Error creating monitor 'tanka-apps-443-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,545 - ERROR - Row 7: Error creating monitor 'tanka-apps-443-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 20:48:12,545 - ERROR - Unexpected error: 'charmap' codec can't encode character '\u2717' in position 2: character maps to <undefined>
+2025-08-06 20:48:12,546 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:48:42,621 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:48:42,628 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502522.6203127 HTTP/1.1" 200 118
+2025-08-06 20:48:42,676 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:48:42,731 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:48:42,942 - INFO - Loaded 0 existing monitors
+2025-08-06 20:48:42,942 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:48:43,058 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:48:43,473 - ERROR - Row 2: Failed to create monitor 'tanka-api-6443-URL': {'msg': 'Added Successfully.', 'monitorID': 1}
+2025-08-06 20:48:43,887 - ERROR - Row 3: Failed to create monitor 'tanka-api-6443-IP': {'msg': 'Added Successfully.', 'monitorID': 2}
+2025-08-06 20:48:44,302 - ERROR - Row 4: Failed to create monitor 'tanka-api-6443-URLtoIP': {'msg': 'Added Successfully.', 'monitorID': 3}
+2025-08-06 20:48:44,719 - ERROR - Row 5: Failed to create monitor 'tanka-apps-443-URL': {'msg': 'Added Successfully.', 'monitorID': 4}
+2025-08-06 20:48:45,139 - ERROR - Row 6: Failed to create monitor 'tanka-apps-443-IP': {'msg': 'Added Successfully.', 'monitorID': 5}
+2025-08-06 20:48:45,562 - ERROR - Row 7: Failed to create monitor 'tanka-apps-443-URLtoIP': {'msg': 'Added Successfully.', 'monitorID': 6}
+2025-08-06 20:48:45,562 - ERROR - Unexpected error: 'charmap' codec can't encode character '\u2717' in position 2: character maps to <undefined>
+2025-08-06 20:48:45,564 - INFO - Disconnected from Uptime Kuma
+2025-08-06 20:49:26,245 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 20:49:26,251 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754502566.2445753 HTTP/1.1" 200 118
+2025-08-06 20:49:26,297 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 20:49:26,354 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 20:49:26,575 - INFO - Loaded 6 existing monitors
+2025-08-06 20:49:26,575 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 20:49:26,692 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 20:49:26,693 - INFO - Row 2: Monitor 'tanka-api-6443-URL' already exists
+2025-08-06 20:49:26,693 - INFO - Row 3: Monitor 'tanka-api-6443-IP' already exists
+2025-08-06 20:49:26,693 - INFO - Row 4: Monitor 'tanka-api-6443-URLtoIP' already exists
+2025-08-06 20:49:26,694 - INFO - Row 5: Monitor 'tanka-apps-443-URL' already exists
+2025-08-06 20:49:26,694 - INFO - Row 6: Monitor 'tanka-apps-443-IP' already exists
+2025-08-06 20:49:26,694 - INFO - Row 7: Monitor 'tanka-apps-443-URLtoIP' already exists
+2025-08-06 20:49:26,695 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:05:15,048 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:05:15,067 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503515.047811 HTTP/1.1" 200 118
+2025-08-06 21:05:15,112 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:05:15,167 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:05:15,378 - INFO - Loaded 0 existing monitors
+2025-08-06 21:05:15,379 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:05:15,379 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 21:05:15,501 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:05:15,503 - INFO - Processed URL for tanka-api-6443-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:05:15,503 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,503 - INFO - Row 2: Would create monitor 'tanka-api-6443-URL' (dry run)
+2025-08-06 21:05:15,503 - INFO - Processed URL for tanka-api-6443-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:05:15,503 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,503 - INFO - Row 3: Would create monitor 'tanka-api-6443-IP' (dry run)
+2025-08-06 21:05:15,800 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:05:15,800 - INFO - Processed URL for tanka-api-6443-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:05:15,801 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,801 - INFO - Row 4: Would create monitor 'tanka-api-6443-URLtoIP' (dry run)
+2025-08-06 21:05:15,801 - INFO - Processed URL for tanka-apps-443-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:05:15,801 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,801 - INFO - Row 5: Would create monitor 'tanka-apps-443-URL' (dry run)
+2025-08-06 21:05:15,801 - INFO - Processed URL for tanka-apps-443-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:05:15,801 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,801 - INFO - Row 6: Would create monitor 'tanka-apps-443-IP' (dry run)
+2025-08-06 21:05:15,928 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:05:15,928 - INFO - Processed URL for tanka-apps-443-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:05:15,928 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:15,928 - INFO - Row 7: Would create monitor 'tanka-apps-443-URLtoIP' (dry run)
+2025-08-06 21:05:15,929 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:05:24,529 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:05:24,536 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503524.5289936 HTTP/1.1" 200 118
+2025-08-06 21:05:24,584 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:05:24,642 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:05:24,853 - INFO - Loaded 0 existing monitors
+2025-08-06 21:05:24,853 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:05:24,967 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:05:24,968 - INFO - Processed URL for tanka-api-6443-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:05:24,968 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:25,382 - INFO - Row 2: Created monitor 'tanka-api-6443-URL' with ID 7
+2025-08-06 21:05:25,382 - INFO - Processed URL for tanka-api-6443-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:05:25,382 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:25,793 - INFO - Row 3: Created monitor 'tanka-api-6443-IP' with ID 8
+2025-08-06 21:05:25,881 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:05:25,881 - INFO - Processed URL for tanka-api-6443-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:05:25,881 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:26,294 - INFO - Row 4: Created monitor 'tanka-api-6443-URLtoIP' with ID 9
+2025-08-06 21:05:26,294 - INFO - Processed URL for tanka-apps-443-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:05:26,294 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:26,710 - INFO - Row 5: Created monitor 'tanka-apps-443-URL' with ID 10
+2025-08-06 21:05:26,710 - INFO - Processed URL for tanka-apps-443-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:05:26,710 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:27,130 - INFO - Row 6: Created monitor 'tanka-apps-443-IP' with ID 11
+2025-08-06 21:05:27,213 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:05:27,213 - INFO - Processed URL for tanka-apps-443-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:05:27,213 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:05:27,635 - INFO - Row 7: Created monitor 'tanka-apps-443-URLtoIP' with ID 12
+2025-08-06 21:05:27,637 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:12:05,616 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:12:05,623 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503925.6151924 HTTP/1.1" 200 118
+2025-08-06 21:12:05,667 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:12:05,723 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:12:05,933 - INFO - Loaded 0 existing monitors
+2025-08-06 21:12:05,935 - INFO - Loaded 0 existing tags
+2025-08-06 21:12:05,936 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:05,936 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 21:12:06,053 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:06,054 - ERROR - Error processing row 2: name 'port_col' is not defined
+2025-08-06 21:12:06,054 - ERROR - Error processing row 3: name 'port_col' is not defined
+2025-08-06 21:12:06,054 - ERROR - Error processing row 4: name 'port_col' is not defined
+2025-08-06 21:12:06,054 - ERROR - Error processing row 5: name 'port_col' is not defined
+2025-08-06 21:12:06,054 - ERROR - Error processing row 6: name 'port_col' is not defined
+2025-08-06 21:12:06,054 - ERROR - Error processing row 7: name 'port_col' is not defined
+2025-08-06 21:12:06,055 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:12:16,077 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:12:16,084 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503936.0769904 HTTP/1.1" 200 118
+2025-08-06 21:12:16,130 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:12:16,192 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:12:16,403 - INFO - Loaded 0 existing monitors
+2025-08-06 21:12:16,404 - INFO - Loaded 0 existing tags
+2025-08-06 21:12:16,404 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:16,404 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 21:12:16,521 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:16,522 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:12:16,522 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,523 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,523 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,523 - INFO - Row 2: Would create monitor 'tanka-api-URL' (dry run)
+2025-08-06 21:12:16,523 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:12:16,523 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,523 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,523 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,523 - INFO - Row 3: Would create monitor 'tanka-api-IP' (dry run)
+2025-08-06 21:12:16,625 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:16,625 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,625 - INFO - Row 4: Would create monitor 'tanka-api-URLtoIP' (dry run)
+2025-08-06 21:12:16,625 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,625 - INFO - Row 5: Would create monitor 'tanka-apps-URL' (dry run)
+2025-08-06 21:12:16,625 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,625 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,625 - INFO - Row 6: Would create monitor 'tanka-apps-IP' (dry run)
+2025-08-06 21:12:16,721 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:16,721 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:12:16,721 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,721 - INFO - Tag creation failed: _build_tag_data() missing 1 required positional argument: 'color'
+2025-08-06 21:12:16,721 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:16,721 - INFO - Row 7: Would create monitor 'tanka-apps-URLtoIP' (dry run)
+2025-08-06 21:12:16,722 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:12:31,122 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:12:31,129 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503951.1213396 HTTP/1.1" 200 118
+2025-08-06 21:12:31,178 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:12:31,238 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:12:31,449 - INFO - Loaded 0 existing monitors
+2025-08-06 21:12:31,451 - INFO - Loaded 0 existing tags
+2025-08-06 21:12:31,451 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:31,451 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 21:12:31,567 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:31,568 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:12:31,570 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,571 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,571 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,571 - INFO - Row 2: Would create monitor 'tanka-api-URL' (dry run)
+2025-08-06 21:12:31,572 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:12:31,573 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,574 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,574 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,574 - INFO - Row 3: Would create monitor 'tanka-api-IP' (dry run)
+2025-08-06 21:12:31,706 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:31,706 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:12:31,708 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,709 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,709 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,709 - INFO - Row 4: Would create monitor 'tanka-api-URLtoIP' (dry run)
+2025-08-06 21:12:31,709 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:12:31,710 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,712 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,712 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,712 - INFO - Row 5: Would create monitor 'tanka-apps-URL' (dry run)
+2025-08-06 21:12:31,712 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:12:31,713 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,714 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,714 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,714 - INFO - Row 6: Would create monitor 'tanka-apps-IP' (dry run)
+2025-08-06 21:12:31,811 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:31,811 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:12:31,812 - WARNING - Failed to create tag: env:test
+2025-08-06 21:12:31,814 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:12:31,814 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:31,814 - INFO - Row 7: Would create monitor 'tanka-apps-URLtoIP' (dry run)
+2025-08-06 21:12:31,815 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:12:38,344 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:12:38,350 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503958.343401 HTTP/1.1" 200 118
+2025-08-06 21:12:38,417 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:12:38,473 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:12:38,684 - INFO - Loaded 0 existing monitors
+2025-08-06 21:12:38,686 - INFO - Loaded 2 existing tags
+2025-08-06 21:12:38,686 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:38,802 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:12:38,803 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:12:38,803 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URL
+2025-08-06 21:12:38,803 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URL
+2025-08-06 21:12:38,803 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:38,803 - ERROR - Row 2: Error creating monitor 'tanka-api-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:38,804 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:12:38,804 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-IP
+2025-08-06 21:12:38,804 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-IP
+2025-08-06 21:12:38,804 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:38,804 - ERROR - Row 3: Error creating monitor 'tanka-api-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:38,907 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:38,908 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:12:38,908 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URLtoIP
+2025-08-06 21:12:38,908 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URLtoIP
+2025-08-06 21:12:38,908 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:38,908 - ERROR - Row 4: Error creating monitor 'tanka-api-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:38,908 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:12:38,908 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URL
+2025-08-06 21:12:38,908 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URL
+2025-08-06 21:12:38,908 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:38,908 - ERROR - Row 5: Error creating monitor 'tanka-apps-URL': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:38,909 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:12:38,909 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-IP
+2025-08-06 21:12:38,909 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-IP
+2025-08-06 21:12:38,909 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:38,909 - ERROR - Row 6: Error creating monitor 'tanka-apps-IP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:39,005 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:12:39,005 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:12:39,005 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URLtoIP
+2025-08-06 21:12:39,005 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URLtoIP
+2025-08-06 21:12:39,005 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:12:39,005 - ERROR - Row 7: Error creating monitor 'tanka-apps-URLtoIP': UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'tags'
+2025-08-06 21:12:39,006 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:13:02,425 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:13:02,432 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503982.4245613 HTTP/1.1" 200 118
+2025-08-06 21:13:02,479 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:13:02,536 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:13:02,747 - INFO - Loaded 0 existing monitors
+2025-08-06 21:13:02,748 - INFO - Loaded 2 existing tags
+2025-08-06 21:13:02,748 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:13:02,863 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:13:02,864 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:13:02,864 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URL
+2025-08-06 21:13:02,864 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URL
+2025-08-06 21:13:02,864 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:03,275 - WARNING - Failed to assign tag 11 to monitor tanka-api-URL: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (13, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:03,276 - WARNING - Failed to assign tag 12 to monitor tanka-api-URL: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (13, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:03,276 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 13
+2025-08-06 21:13:03,276 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:13:03,276 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-IP
+2025-08-06 21:13:03,277 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-IP
+2025-08-06 21:13:03,277 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:03,689 - WARNING - Failed to assign tag 11 to monitor tanka-api-IP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (14, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:03,691 - WARNING - Failed to assign tag 12 to monitor tanka-api-IP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (14, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:03,691 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 14
+2025-08-06 21:13:03,778 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:13:03,778 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:13:03,778 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URLtoIP
+2025-08-06 21:13:03,778 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URLtoIP
+2025-08-06 21:13:03,778 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:04,195 - WARNING - Failed to assign tag 11 to monitor tanka-api-URLtoIP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (15, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:04,196 - WARNING - Failed to assign tag 12 to monitor tanka-api-URLtoIP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (15, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:04,196 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 15
+2025-08-06 21:13:04,196 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:13:04,197 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URL
+2025-08-06 21:13:04,197 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URL
+2025-08-06 21:13:04,197 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:04,615 - WARNING - Failed to assign tag 11 to monitor tanka-apps-URL: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (16, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:04,617 - WARNING - Failed to assign tag 12 to monitor tanka-apps-URL: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (16, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:04,617 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 16
+2025-08-06 21:13:04,617 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:13:04,617 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-IP
+2025-08-06 21:13:04,617 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-IP
+2025-08-06 21:13:04,617 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:05,039 - WARNING - Failed to assign tag 11 to monitor tanka-apps-IP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (17, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:05,040 - WARNING - Failed to assign tag 12 to monitor tanka-apps-IP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (17, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:05,040 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 17
+2025-08-06 21:13:05,125 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:13:05,125 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:13:05,125 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URLtoIP
+2025-08-06 21:13:05,125 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URLtoIP
+2025-08-06 21:13:05,125 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:13:05,548 - WARNING - Failed to assign tag 11 to monitor tanka-apps-URLtoIP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (18, 11, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:05,549 - WARNING - Failed to assign tag 12 to monitor tanka-apps-URLtoIP: INSERT INTO monitor_tag (tag_id, monitor_id, value) VALUES (18, 12, '') - SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+2025-08-06 21:13:05,550 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 18
+2025-08-06 21:13:05,550 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:16:30,424 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:16:30,431 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754504190.4234073 HTTP/1.1" 200 118
+2025-08-06 21:16:30,477 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:16:30,533 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:16:30,744 - INFO - Loaded 0 existing monitors
+2025-08-06 21:16:30,745 - INFO - Loaded 0 existing tags
+2025-08-06 21:16:30,745 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:16:30,745 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-06 21:16:31,366 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:16:31,368 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:16:31,370 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,371 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,371 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,371 - INFO - Row 2: Would create monitor 'tanka-api-URL' (dry run)
+2025-08-06 21:16:31,371 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:16:31,372 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,374 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,374 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,374 - INFO - Row 3: Would create monitor 'tanka-api-IP' (dry run)
+2025-08-06 21:16:31,485 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:16:31,485 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:16:31,486 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,488 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,488 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,488 - INFO - Row 4: Would create monitor 'tanka-api-URLtoIP' (dry run)
+2025-08-06 21:16:31,488 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:16:31,489 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,490 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,491 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,491 - INFO - Row 5: Would create monitor 'tanka-apps-URL' (dry run)
+2025-08-06 21:16:31,491 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:16:31,492 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,493 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,493 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,494 - INFO - Row 6: Would create monitor 'tanka-apps-IP' (dry run)
+2025-08-06 21:16:31,594 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:16:31,595 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:16:31,596 - WARNING - Failed to create tag: env:test
+2025-08-06 21:16:31,598 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:16:31,598 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:31,598 - INFO - Row 7: Would create monitor 'tanka-apps-URLtoIP' (dry run)
+2025-08-06 21:16:31,599 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:16:38,163 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:16:38,183 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754504198.1621823 HTTP/1.1" 200 118
+2025-08-06 21:16:38,241 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:16:38,298 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:16:38,509 - INFO - Loaded 0 existing monitors
+2025-08-06 21:16:38,511 - INFO - Loaded 2 existing tags
+2025-08-06 21:16:38,511 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:16:38,635 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:16:38,637 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:16:38,637 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-URL
+2025-08-06 21:16:38,637 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-URL
+2025-08-06 21:16:38,637 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:39,055 - INFO - Assigned tag 23 to monitor tanka-api-URL (ID: 19)
+2025-08-06 21:16:39,061 - INFO - Assigned tag 24 to monitor tanka-api-URL (ID: 19)
+2025-08-06 21:16:39,061 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 19
+2025-08-06 21:16:39,061 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:16:39,061 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-IP
+2025-08-06 21:16:39,061 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-IP
+2025-08-06 21:16:39,061 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:39,483 - INFO - Assigned tag 23 to monitor tanka-api-IP (ID: 20)
+2025-08-06 21:16:39,489 - INFO - Assigned tag 24 to monitor tanka-api-IP (ID: 20)
+2025-08-06 21:16:39,489 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 20
+2025-08-06 21:16:39,593 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:16:39,593 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:16:39,593 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-URLtoIP
+2025-08-06 21:16:39,593 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-URLtoIP
+2025-08-06 21:16:39,593 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:40,020 - INFO - Assigned tag 23 to monitor tanka-api-URLtoIP (ID: 21)
+2025-08-06 21:16:40,027 - INFO - Assigned tag 24 to monitor tanka-api-URLtoIP (ID: 21)
+2025-08-06 21:16:40,027 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 21
+2025-08-06 21:16:40,027 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:16:40,027 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-URL
+2025-08-06 21:16:40,027 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-URL
+2025-08-06 21:16:40,027 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:40,461 - INFO - Assigned tag 23 to monitor tanka-apps-URL (ID: 22)
+2025-08-06 21:16:40,469 - INFO - Assigned tag 24 to monitor tanka-apps-URL (ID: 22)
+2025-08-06 21:16:40,469 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 22
+2025-08-06 21:16:40,469 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:16:40,469 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-IP
+2025-08-06 21:16:40,469 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-IP
+2025-08-06 21:16:40,470 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:40,908 - INFO - Assigned tag 23 to monitor tanka-apps-IP (ID: 23)
+2025-08-06 21:16:40,916 - INFO - Assigned tag 24 to monitor tanka-apps-IP (ID: 23)
+2025-08-06 21:16:40,916 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 23
+2025-08-06 21:16:41,027 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:16:41,027 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:16:41,027 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-URLtoIP
+2025-08-06 21:16:41,028 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-URLtoIP
+2025-08-06 21:16:41,028 - INFO - Monitor groups not supported by API, will add to description: k8s/Openshift/Test
+2025-08-06 21:16:41,454 - INFO - Assigned tag 23 to monitor tanka-apps-URLtoIP (ID: 24)
+2025-08-06 21:16:41,459 - INFO - Assigned tag 24 to monitor tanka-apps-URLtoIP (ID: 24)
+2025-08-06 21:16:41,460 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 24
+2025-08-06 21:16:41,460 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:21:41,089 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:21:41,099 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754504501.0876877 HTTP/1.1" 200 118
+2025-08-06 21:21:41,147 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:21:41,212 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:21:41,423 - INFO - Loaded 0 existing monitors
+2025-08-06 21:21:41,426 - INFO - Loaded 2 existing tags
+2025-08-06 21:21:41,426 - INFO - Starting import from ../documents/uptime-urls.xlsx
+2025-08-06 21:21:41,597 - INFO - Read 6 rows from ../documents/uptime-urls.xlsx
+2025-08-06 21:21:41,599 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:21:41,599 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-URL
+2025-08-06 21:21:41,599 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-URL
+2025-08-06 21:21:41,799 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:42,218 - INFO - Assigned tag 23 to monitor tanka-api-URL (ID: 25)
+2025-08-06 21:21:42,224 - INFO - Assigned tag 24 to monitor tanka-api-URL (ID: 25)
+2025-08-06 21:21:42,225 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 25
+2025-08-06 21:21:42,225 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:21:42,225 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-IP
+2025-08-06 21:21:42,225 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-IP
+2025-08-06 21:21:42,426 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:42,846 - INFO - Assigned tag 23 to monitor tanka-api-IP (ID: 26)
+2025-08-06 21:21:42,854 - INFO - Assigned tag 24 to monitor tanka-api-IP (ID: 26)
+2025-08-06 21:21:42,854 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 26
+2025-08-06 21:21:42,958 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:21:42,958 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:21:42,958 - INFO - Added tag env:test (ID: 23) to monitor tanka-api-URLtoIP
+2025-08-06 21:21:42,958 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-api-URLtoIP
+2025-08-06 21:21:43,159 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:43,583 - INFO - Assigned tag 23 to monitor tanka-api-URLtoIP (ID: 27)
+2025-08-06 21:21:43,589 - INFO - Assigned tag 24 to monitor tanka-api-URLtoIP (ID: 27)
+2025-08-06 21:21:43,589 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 27
+2025-08-06 21:21:43,589 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:21:43,589 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-URL
+2025-08-06 21:21:43,589 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-URL
+2025-08-06 21:21:43,790 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:44,216 - INFO - Assigned tag 23 to monitor tanka-apps-URL (ID: 28)
+2025-08-06 21:21:44,223 - INFO - Assigned tag 24 to monitor tanka-apps-URL (ID: 28)
+2025-08-06 21:21:44,223 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 28
+2025-08-06 21:21:44,223 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:21:44,223 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-IP
+2025-08-06 21:21:44,223 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-IP
+2025-08-06 21:21:44,423 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:44,857 - INFO - Assigned tag 23 to monitor tanka-apps-IP (ID: 29)
+2025-08-06 21:21:44,865 - INFO - Assigned tag 24 to monitor tanka-apps-IP (ID: 29)
+2025-08-06 21:21:44,866 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 29
+2025-08-06 21:21:44,964 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:21:44,964 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:21:44,964 - INFO - Added tag env:test (ID: 23) to monitor tanka-apps-URLtoIP
+2025-08-06 21:21:44,964 - INFO - Added tag type:api-openshift (ID: 24) to monitor tanka-apps-URLtoIP
+2025-08-06 21:21:45,165 - ERROR - Error creating monitor group k8s/Openshift/Test: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'active'
+2025-08-06 21:21:45,595 - INFO - Assigned tag 23 to monitor tanka-apps-URLtoIP (ID: 30)
+2025-08-06 21:21:45,601 - INFO - Assigned tag 24 to monitor tanka-apps-URLtoIP (ID: 30)
+2025-08-06 21:21:45,601 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 30
+2025-08-06 21:21:45,602 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:22:46,798 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:22:46,806 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754504566.7970788 HTTP/1.1" 200 118
+2025-08-06 21:22:46,853 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:22:46,916 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:22:46,918 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:23:12,990 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:23:12,997 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754504592.9888413 HTTP/1.1" 200 118
+2025-08-06 21:23:13,043 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:23:13,107 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:23:13,108 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:24:05,049 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:24:05,123 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:24:05,124 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:31:20,356 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:31:20,360 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:31:20,362 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:31:59,685 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:31:59,688 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:31:59,689 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:32:24,968 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:32:25,036 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:32:25,237 - INFO - Loaded 0 existing monitors
+2025-08-06 21:32:25,240 - INFO - Loaded 0 existing tags
+2025-08-06 21:32:25,240 - INFO - Starting import from ..\documents\uptime-urls.xlsx
+2025-08-06 21:32:25,390 - INFO - Read 6 rows from ..\documents\uptime-urls.xlsx
+2025-08-06 21:32:25,391 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-06 21:32:25,394 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:25,395 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:27,255 - INFO - Assigned monitor 'tanka-api-URL' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:27,687 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 4
+2025-08-06 21:32:27,687 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-06 21:32:27,688 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:27,690 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:27,690 - INFO - Assigned monitor 'tanka-api-IP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:28,131 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 5
+2025-08-06 21:32:28,231 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:32:28,232 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-06 21:32:28,234 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:28,236 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:28,236 - INFO - Assigned monitor 'tanka-api-URLtoIP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:28,684 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 6
+2025-08-06 21:32:28,685 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-06 21:32:28,687 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:28,690 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:28,690 - INFO - Assigned monitor 'tanka-apps-URL' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:29,148 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 7
+2025-08-06 21:32:29,149 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-06 21:32:29,151 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:29,154 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:29,154 - INFO - Assigned monitor 'tanka-apps-IP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:29,632 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 8
+2025-08-06 21:32:29,717 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-06 21:32:29,717 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-06 21:32:29,719 - WARNING - Failed to create tag: env:test
+2025-08-06 21:32:29,720 - WARNING - Failed to create tag: type:api-openshift
+2025-08-06 21:32:29,720 - INFO - Assigned monitor 'tanka-apps-URLtoIP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-06 21:32:30,196 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 9
+2025-08-06 21:32:30,198 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:02:41,142 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:02:41,201 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:02:41,462 - INFO - Loaded 9 existing monitors
+2025-08-07 01:02:41,465 - INFO - Loaded 3 existing tags
+2025-08-07 01:02:41,465 - INFO - Starting import from ..\documents\uptime-urls.xlsx
+2025-08-07 01:02:41,465 - INFO - DRY RUN MODE - No monitors will be created
+2025-08-07 01:02:41,592 - INFO - Read 6 rows from ..\documents\uptime-urls.xlsx
+2025-08-07 01:02:41,594 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-07 01:02:41,594 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URL
+2025-08-07 01:02:41,594 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URL
+2025-08-07 01:02:42,200 - INFO - Assigned monitor 'tanka-api-URL' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,200 - INFO - Row 2: Monitor 'tanka-api-URL' already exists
+2025-08-07 01:02:42,200 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-07 01:02:42,200 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-IP
+2025-08-07 01:02:42,201 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-IP
+2025-08-07 01:02:42,201 - INFO - Assigned monitor 'tanka-api-IP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,201 - INFO - Row 3: Monitor 'tanka-api-IP' already exists
+2025-08-07 01:02:42,334 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:02:42,334 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-07 01:02:42,334 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URLtoIP
+2025-08-07 01:02:42,334 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URLtoIP
+2025-08-07 01:02:42,334 - INFO - Assigned monitor 'tanka-api-URLtoIP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,334 - INFO - Row 4: Monitor 'tanka-api-URLtoIP' already exists
+2025-08-07 01:02:42,334 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-07 01:02:42,334 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URL
+2025-08-07 01:02:42,334 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URL
+2025-08-07 01:02:42,335 - INFO - Assigned monitor 'tanka-apps-URL' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,335 - INFO - Row 5: Monitor 'tanka-apps-URL' already exists
+2025-08-07 01:02:42,335 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-07 01:02:42,335 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-IP
+2025-08-07 01:02:42,335 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-IP
+2025-08-07 01:02:42,335 - INFO - Assigned monitor 'tanka-apps-IP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,335 - INFO - Row 6: Monitor 'tanka-apps-IP' already exists
+2025-08-07 01:02:42,481 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:02:42,481 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-07 01:02:42,481 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URLtoIP
+2025-08-07 01:02:42,481 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URLtoIP
+2025-08-07 01:02:42,481 - INFO - Assigned monitor 'tanka-apps-URLtoIP' to group: k8s/Openshift/Test (ID: 3)
+2025-08-07 01:02:42,481 - INFO - Row 7: Monitor 'tanka-apps-URLtoIP' already exists
+2025-08-07 01:02:42,482 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:04:39,219 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-07 01:04:39,240 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754517879.218506 HTTP/1.1" 200 118
+2025-08-07 01:04:39,287 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:04:39,345 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:04:39,556 - INFO - Loaded 0 existing monitors
+2025-08-07 01:04:39,558 - INFO - Loaded 3 existing tags
+2025-08-07 01:04:39,558 - INFO - Starting import from ..\documents\uptime-urls.xlsx
+2025-08-07 01:04:39,683 - INFO - Read 6 rows from ..\documents\uptime-urls.xlsx
+2025-08-07 01:04:39,684 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-07 01:04:39,684 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URL
+2025-08-07 01:04:39,684 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URL
+2025-08-07 01:04:41,536 - INFO - Assigned monitor 'tanka-api-URL' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:41,974 - INFO - Assigned tag 11 to monitor tanka-api-URL (ID: 13)
+2025-08-07 01:04:41,984 - INFO - Assigned tag 12 to monitor tanka-api-URL (ID: 13)
+2025-08-07 01:04:41,984 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 13
+2025-08-07 01:04:41,984 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-07 01:04:41,984 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-IP
+2025-08-07 01:04:41,984 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-IP
+2025-08-07 01:04:41,984 - INFO - Assigned monitor 'tanka-api-IP' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:42,429 - INFO - Assigned tag 11 to monitor tanka-api-IP (ID: 14)
+2025-08-07 01:04:42,438 - INFO - Assigned tag 12 to monitor tanka-api-IP (ID: 14)
+2025-08-07 01:04:42,438 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 14
+2025-08-07 01:04:42,528 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:04:42,529 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-07 01:04:42,529 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URLtoIP
+2025-08-07 01:04:42,529 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URLtoIP
+2025-08-07 01:04:42,529 - INFO - Assigned monitor 'tanka-api-URLtoIP' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:42,982 - INFO - Assigned tag 11 to monitor tanka-api-URLtoIP (ID: 15)
+2025-08-07 01:04:42,991 - INFO - Assigned tag 12 to monitor tanka-api-URLtoIP (ID: 15)
+2025-08-07 01:04:42,991 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 15
+2025-08-07 01:04:42,991 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-07 01:04:42,991 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URL
+2025-08-07 01:04:42,991 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URL
+2025-08-07 01:04:42,991 - INFO - Assigned monitor 'tanka-apps-URL' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:43,454 - INFO - Assigned tag 11 to monitor tanka-apps-URL (ID: 16)
+2025-08-07 01:04:43,463 - INFO - Assigned tag 12 to monitor tanka-apps-URL (ID: 16)
+2025-08-07 01:04:43,463 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 16
+2025-08-07 01:04:43,463 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-07 01:04:43,463 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-IP
+2025-08-07 01:04:43,463 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-IP
+2025-08-07 01:04:43,463 - INFO - Assigned monitor 'tanka-apps-IP' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:43,930 - INFO - Assigned tag 11 to monitor tanka-apps-IP (ID: 17)
+2025-08-07 01:04:43,940 - INFO - Assigned tag 12 to monitor tanka-apps-IP (ID: 17)
+2025-08-07 01:04:43,940 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 17
+2025-08-07 01:04:44,032 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:04:44,032 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-07 01:04:44,032 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URLtoIP
+2025-08-07 01:04:44,032 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URLtoIP
+2025-08-07 01:04:44,032 - INFO - Assigned monitor 'tanka-apps-URLtoIP' to group: k8s/Openshift/Test (ID: 12)
+2025-08-07 01:04:44,505 - INFO - Assigned tag 11 to monitor tanka-apps-URLtoIP (ID: 18)
+2025-08-07 01:04:44,514 - INFO - Assigned tag 12 to monitor tanka-apps-URLtoIP (ID: 18)
+2025-08-07 01:04:44,514 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 18
+2025-08-07 01:04:44,515 - INFO - Disconnected from Uptime Kuma

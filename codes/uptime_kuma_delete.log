@@ -1,0 +1,96 @@
+2025-08-06 21:00:47,935 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:00:47,957 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503247.9343667 HTTP/1.1" 200 118
+2025-08-06 21:00:48,015 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:00:48,072 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:00:48,072 - INFO - Starting bulk delete operation
+2025-08-06 21:00:48,292 - INFO - Found 6 monitors
+2025-08-06 21:00:48,293 - ERROR - Error during bulk delete operation: 'charmap' codec can't encode character '\U0001f50d' in position 2: character maps to <undefined>
+2025-08-06 21:00:48,293 - ERROR - Unexpected error: 'charmap' codec can't encode character '\U0001f50d' in position 2: character maps to <undefined>
+2025-08-06 21:00:48,294 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:01:05,970 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:01:05,995 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503265.9690614 HTTP/1.1" 200 118
+2025-08-06 21:01:06,054 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:01:06,110 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:01:06,110 - INFO - Starting bulk delete operation
+2025-08-06 21:01:06,331 - INFO - Found 6 monitors
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-api-6443-URL' (ID: 1) - DRY RUN
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-api-6443-IP' (ID: 2) - DRY RUN
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-api-6443-URLtoIP' (ID: 3) - DRY RUN
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-apps-443-URL' (ID: 4) - DRY RUN
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-apps-443-IP' (ID: 5) - DRY RUN
+2025-08-06 21:01:06,331 - INFO - Would delete monitor 'tanka-apps-443-URLtoIP' (ID: 6) - DRY RUN
+2025-08-06 21:01:06,332 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:01:10,978 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:01:10,984 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503270.9775178 HTTP/1.1" 200 118
+2025-08-06 21:01:11,030 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:01:11,086 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:01:11,087 - INFO - Starting bulk delete operation
+2025-08-06 21:01:11,307 - INFO - Found 6 monitors
+2025-08-06 21:01:11,511 - INFO - Deleted monitor 'tanka-api-6443-URL' (ID: 1)
+2025-08-06 21:01:11,713 - INFO - Deleted monitor 'tanka-api-6443-IP' (ID: 2)
+2025-08-06 21:01:11,917 - INFO - Deleted monitor 'tanka-api-6443-URLtoIP' (ID: 3)
+2025-08-06 21:01:12,120 - INFO - Deleted monitor 'tanka-apps-443-URL' (ID: 4)
+2025-08-06 21:01:12,323 - INFO - Deleted monitor 'tanka-apps-443-IP' (ID: 5)
+2025-08-06 21:01:12,525 - INFO - Deleted monitor 'tanka-apps-443-URLtoIP' (ID: 6)
+2025-08-06 21:01:12,526 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:10:33,846 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-06 21:10:33,871 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754503833.8459694 HTTP/1.1" 200 118
+2025-08-06 21:10:33,929 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:10:33,989 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:10:33,989 - INFO - Starting bulk delete operation
+2025-08-06 21:10:34,210 - INFO - Found 6 monitors
+2025-08-06 21:10:34,413 - INFO - Deleted monitor 'tanka-api-6443-URL' (ID: 7)
+2025-08-06 21:10:34,617 - INFO - Deleted monitor 'tanka-api-6443-IP' (ID: 8)
+2025-08-06 21:10:34,820 - INFO - Deleted monitor 'tanka-api-6443-URLtoIP' (ID: 9)
+2025-08-06 21:10:35,023 - INFO - Deleted monitor 'tanka-apps-443-URL' (ID: 10)
+2025-08-06 21:10:35,226 - INFO - Deleted monitor 'tanka-apps-443-IP' (ID: 11)
+2025-08-06 21:10:35,429 - INFO - Deleted monitor 'tanka-apps-443-URLtoIP' (ID: 12)
+2025-08-06 21:10:35,430 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:15:58,908 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:15:58,973 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:15:58,973 - INFO - Starting bulk delete operation
+2025-08-06 21:15:59,194 - INFO - Found 6 monitors
+2025-08-06 21:15:59,397 - INFO - Deleted monitor 'tanka-api-URL' (ID: 13)
+2025-08-06 21:15:59,599 - INFO - Deleted monitor 'tanka-api-IP' (ID: 14)
+2025-08-06 21:15:59,803 - INFO - Deleted monitor 'tanka-api-URLtoIP' (ID: 15)
+2025-08-06 21:16:00,006 - INFO - Deleted monitor 'tanka-apps-URL' (ID: 16)
+2025-08-06 21:16:00,209 - INFO - Deleted monitor 'tanka-apps-IP' (ID: 17)
+2025-08-06 21:16:00,413 - INFO - Deleted monitor 'tanka-apps-URLtoIP' (ID: 18)
+2025-08-06 21:16:00,414 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:21:28,795 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:21:28,860 - INFO - Successfully logged in to Uptime Kuma
+2025-08-06 21:21:28,861 - INFO - Starting bulk delete operation
+2025-08-06 21:21:29,093 - INFO - Found 6 monitors
+2025-08-06 21:21:29,297 - INFO - Deleted monitor 'tanka-api-URL' (ID: 19)
+2025-08-06 21:21:29,500 - INFO - Deleted monitor 'tanka-api-IP' (ID: 20)
+2025-08-06 21:21:29,705 - INFO - Deleted monitor 'tanka-api-URLtoIP' (ID: 21)
+2025-08-06 21:21:29,910 - INFO - Deleted monitor 'tanka-apps-URL' (ID: 22)
+2025-08-06 21:21:30,115 - INFO - Deleted monitor 'tanka-apps-IP' (ID: 23)
+2025-08-06 21:21:30,318 - INFO - Deleted monitor 'tanka-apps-URLtoIP' (ID: 24)
+2025-08-06 21:21:30,319 - INFO - Disconnected from Uptime Kuma
+2025-08-06 21:23:19,248 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-06 21:23:19,309 - ERROR - Failed to login: Incorrect username or password.
+2025-08-06 21:23:19,310 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:02:35,795 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:02:35,856 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:02:35,856 - INFO - Starting bulk delete operation
+2025-08-07 01:02:36,130 - INFO - Found 9 monitors
+2025-08-07 01:02:36,130 - ERROR - Error during bulk delete operation: 'charmap' codec can't encode character '\U0001f4c1' in position 17: character maps to <undefined>
+2025-08-07 01:02:36,131 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:04:01,837 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:04:01,896 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:04:01,896 - INFO - Starting bulk delete operation
+2025-08-07 01:04:02,158 - INFO - Found 9 monitors
+2025-08-07 01:04:02,158 - ERROR - Error during bulk delete operation: 'charmap' codec can't encode character '\U0001f4c1' in position 17: character maps to <undefined>
+2025-08-07 01:04:02,159 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:04:25,376 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:04:25,437 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:04:25,437 - INFO - Starting bulk delete operation
+2025-08-07 01:04:25,699 - INFO - Found 9 monitors
+2025-08-07 01:04:26,520 - INFO - Deleted monitor 'tanka-api-URL' (ID: 4)
+2025-08-07 01:04:26,724 - INFO - Deleted monitor 'tanka-api-IP' (ID: 5)
+2025-08-07 01:04:26,928 - INFO - Deleted monitor 'tanka-api-URLtoIP' (ID: 6)
+2025-08-07 01:04:27,132 - INFO - Deleted monitor 'tanka-apps-URL' (ID: 7)
+2025-08-07 01:04:27,335 - INFO - Deleted monitor 'tanka-apps-IP' (ID: 8)
+2025-08-07 01:04:27,539 - INFO - Deleted monitor 'tanka-apps-URLtoIP' (ID: 9)
+2025-08-07 01:04:27,540 - INFO - Disconnected from Uptime Kuma
