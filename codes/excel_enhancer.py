@@ -52,26 +52,52 @@ class ExcelEnhancer:
             if result.returncode == 0:
                 # Parse nslookup output to get IP
                 lines = result.stdout.split('\n')
+                found_name_section = False
+                
                 for line in lines:
                     line = line.strip()
-                    if line.startswith('Address:') and ':' not in line:
-                        # Found IPv4 address line
-                        ip = line.split('Address:')[1].strip()
-                        if ip and ip != hostname:
-                            logger.info(f"Resolved {hostname} to {ip}")
-                            return ip
-                
-                # Alternative parsing for different nslookup output formats
-                for line in lines:
-                    if 'Address:' in line and '#' not in line:
+                    
+                    # Look for "Ad:" or "Name:" line which indicates the target hostname
+                    if line.startswith('Ad:') or line.startswith('Name:'):
+                        found_name_section = True
+                        continue
+                    
+                    # Look for "Addresses:" section
+                    if line.startswith('Addresses:'):
+                        # Get IP from same line after "Addresses:"
+                        ip_part = line.split('Addresses:')[1].strip()
+                        if ip_part and self._is_valid_ipv4(ip_part):
+                            logger.info(f"Resolved {hostname} to {ip_part}")
+                            return ip_part
+                        found_name_section = True
+                        continue
+                    
+                    # If we found the name section, look for IP addresses in subsequent lines
+                    if found_name_section:
+                        # Skip IPv6 addresses (contain colons) and get IPv4
+                        if ':' not in line and self._is_valid_ipv4(line):
+                            logger.info(f"Resolved {hostname} to {line}")
+                            return line
+                        
+                        # Also check if line contains multiple IPs (space separated)
                         parts = line.split()
                         for part in parts:
-                            # Check if it looks like an IPv4 address
-                            if '.' in part and all(c.isdigit() or c == '.' for c in part):
-                                octets = part.split('.')
-                                if len(octets) == 4 and all(0 <= int(octet) <= 255 for octet in octets if octet.isdigit()):
-                                    logger.info(f"Resolved {hostname} to {part}")
-                                    return part
+                            if self._is_valid_ipv4(part.strip()):
+                                logger.info(f"Resolved {hostname} to {part}")
+                                return part.strip()
+                
+                # Fallback: Look for any IPv4 address in output (but skip DNS server address)
+                dns_server_found = False
+                for line in lines:
+                    line = line.strip()
+                    # Skip DNS server address line
+                    if line.startswith('Address:') and not dns_server_found:
+                        dns_server_found = True
+                        continue
+                    
+                    if self._is_valid_ipv4(line):
+                        logger.info(f"Resolved {hostname} to {line}")
+                        return line
             
             logger.warning(f"Failed to resolve {hostname}")
             return "FAILED"
@@ -82,6 +108,20 @@ class ExcelEnhancer:
         except Exception as e:
             logger.error(f"DNS lookup error for {hostname}: {str(e)}")
             return "ERROR"
+    
+    def _is_valid_ipv4(self, ip: str) -> bool:
+        """Check if string is a valid IPv4 address"""
+        try:
+            parts = ip.split('.')
+            if len(parts) != 4:
+                return False
+            for part in parts:
+                num = int(part)
+                if num < 0 or num > 255:
+                    return False
+            return True
+        except (ValueError, AttributeError):
+            return False
     
     def enhance_excel(self, excel_file_path: str) -> str:
         """
