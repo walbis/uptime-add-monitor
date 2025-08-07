@@ -10,8 +10,13 @@ import socket
 import logging
 import sys
 import os
+import ssl
+import urllib3
 from typing import Dict, List, Optional, Tuple
 from uptime_kuma_api import UptimeKumaApi, MonitorType
+
+# Disable SSL warnings for self-signed certificates
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # Configure logging
 logging.basicConfig(
@@ -42,11 +47,32 @@ class OCClusterMonitor:
     def connect_and_login(self, username: str, password: str) -> bool:
         """Connect to Uptime Kuma and login"""
         try:
+            # For self-signed certificates, monkey patch the SSL context globally
+            import requests
+            from requests.adapters import HTTPAdapter
+            from urllib3.util.retry import Retry
+            
+            # Create a custom session that ignores SSL verification
+            session = requests.Session()
+            session.verify = False
+            
+            # Monkey patch the requests module used by uptime-kuma-api
+            original_request = requests.request
+            def patched_request(*args, **kwargs):
+                kwargs['verify'] = False
+                return original_request(*args, **kwargs)
+            requests.request = patched_request
+            
+            # Initialize API normally - the monkey patch will handle SSL bypass
             self.api = UptimeKumaApi(self.server_url)
             logger.info(f"Connected to Uptime Kuma at {self.server_url}")
             
+            # Login with credentials
             self.api.login(username, password)
             logger.info("Successfully logged in to Uptime Kuma")
+            
+            # Restore original request method
+            requests.request = original_request
             
             # Load existing monitors and tags
             self.load_existing_monitors()
@@ -56,6 +82,8 @@ class OCClusterMonitor:
             
         except Exception as e:
             logger.error(f"Failed to connect or login: {str(e)}")
+            logger.error(f"If using HTTPS with self-signed certificate, make sure the server URL is correct")
+            logger.error(f"Common issues: Wrong URL, incorrect credentials, or SSL certificate problems")
             return False
     
     def load_existing_monitors(self):
@@ -631,9 +659,9 @@ def get_user_inputs():
         break
     
     # Get Uptime Kuma URL
-    uptime_url = input("Uptime Kuma URL (default: http://localhost:3000): ").strip()
+    uptime_url = input("Uptime Kuma URL (default: https://localhost:3001): ").strip()
     if not uptime_url:
-        uptime_url = "http://localhost:3000"
+        uptime_url = "https://localhost:3001"
     
     # Get credentials
     username = input("Uptime Kuma Username: ").strip()

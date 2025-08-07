@@ -9,6 +9,7 @@ This tool automatically generates monitors for OpenShift clusters in Uptime Kuma
 - 📊 **Excel-Based Configuration**: Uses Excel files for cluster configuration
 - 🔔 **Certificate Expiry Notifications**: Enables SSL certificate expiry notifications for all monitors
 - 🎯 **Interactive Mode**: Asks for inputs interactively instead of command-line arguments
+- 🔒 **Self-Signed Certificate Support**: Automatically handles HTTPS connections with self-signed certificates
 
 ## Installation
 
@@ -27,11 +28,13 @@ python oc_cluster_monitor.py
 
 The script will ask for:
 - 📊 **Excel file path**: Path to your cluster configuration file (e.g., `/opt/excel.xlsx`)
-- 🌐 **Uptime Kuma URL**: Your Uptime Kuma instance URL (default: `http://localhost:3000`)
+- 🌐 **Uptime Kuma URL**: Your Uptime Kuma instance URL (default: `https://localhost:3001`)
 - 👤 **Username**: Your Uptime Kuma username
 - 🔑 **Password**: Your Uptime Kuma password
 - 🧪 **Dry run mode**: Whether to simulate the process without creating monitors
 - 📝 **Verbose logging**: Whether to enable detailed logging
+
+**Note**: The script automatically handles self-signed certificates for HTTPS connections, so you don't need to worry about SSL verification errors.
 
 ## Excel File Format
 

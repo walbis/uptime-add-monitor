@@ -62,3 +62,5 @@
 2025-08-07 09:19:08,566 - INFO - [SUCCESS] sevda-api-vip: Created monitor 'sevda-api-vip' with ID 68
 2025-08-07 09:19:08,566 - INFO - Cluster sevda: 4 success, 0 failed
 2025-08-07 09:19:08,567 - INFO - Disconnected from Uptime Kuma
+2025-08-07 09:43:00,800 - ERROR - Failed to connect or login: UptimeKumaApi.__init__() got an unexpected keyword argument 'verify'
+2025-08-07 09:43:00,800 - ERROR - If using HTTPS with self-signed certificate, make sure the server URL is correct
