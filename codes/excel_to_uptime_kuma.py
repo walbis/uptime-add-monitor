@@ -200,76 +200,20 @@ class UptimeKumaImporter:
             logger.warning(f"Unknown URL type: {url_type}, using URL as-is")
             return f"{url}:{port}"
     
-    def create_monitor_group(self, group_path: str) -> Optional[int]:
+    def get_group_info(self, group_path: str) -> str:
         """
-        Create monitor group hierarchy using parent monitors
+        Get group information for monitor description
         
         Args:
             group_path: Group path like 'k8s/Openshift/Test'
             
         Returns:
-            Group ID (parent monitor ID) of the final group or None if creation fails
+            Formatted group information string
         """
         if not group_path or group_path.strip() == '':
-            return None
-            
-        # Check if we already processed this group
-        if group_path in self.existing_groups:
-            return self.existing_groups[group_path]
+            return ""
         
-        try:
-            # Split path and create hierarchy using monitors as groups
-            path_parts = [part.strip() for part in group_path.split('/') if part.strip()]
-            parent_id = None
-            current_path = ""
-            
-            for i, part in enumerate(path_parts):
-                current_path = '/'.join(path_parts[:i+1])
-                
-                if current_path in self.existing_groups:
-                    parent_id = self.existing_groups[current_path]
-                    continue
-                
-                # Create a "group monitor" to represent this hierarchy level
-                group_monitor_name = f"📁 {part}"  # Use folder emoji to indicate group
-                
-                # Check if this group monitor already exists
-                existing_monitors = self.api.get_monitors()
-                existing_group = None
-                for monitor in existing_monitors:
-                    if monitor['name'] == group_monitor_name and monitor.get('parent') == parent_id:
-                        existing_group = monitor
-                        break
-                
-                if existing_group:
-                    parent_id = existing_group['id']
-                    self.existing_groups[current_path] = parent_id
-                    logger.info(f"Using existing group monitor: {group_monitor_name} (ID: {parent_id})")
-                else:
-                    # Create a dummy monitor to act as group container
-                    group_config = {
-                        'type': 'http',  # Dummy type
-                        'name': group_monitor_name,
-                        'url': 'https://uptime.kuma.pet',  # Dummy URL
-                        'description': f'Monitor group for: {current_path}',
-                        'parent': parent_id
-                    }
-                    
-                    result = self.api.add_monitor(**group_config)
-                    if isinstance(result, dict) and result.get('monitorID'):
-                        group_monitor_id = result['monitorID']
-                        parent_id = group_monitor_id
-                        self.existing_groups[current_path] = parent_id
-                        logger.info(f"Created group monitor: {group_monitor_name} (ID: {parent_id})")
-                    else:
-                        logger.error(f"Failed to create group monitor: {group_monitor_name}")
-                        return None
-            
-            return parent_id
-            
-        except Exception as e:
-            logger.error(f"Error creating monitor group {group_path}: {str(e)}")
-            return None
+        return f"Group: {group_path}"
     
     def validate_excel_data(self, df: pd.DataFrame) -> tuple[bool, List[str]]:
         """
@@ -417,29 +361,19 @@ class UptimeKumaImporter:
         if tag_ids:
             monitor_config['tags'] = tag_ids
         
-        # Create description
-        if description_parts:
-            monitor_config['description'] = ' | '.join(description_parts)
-        
-        # Handle Monitor Group - try to create actual groups
+        # Handle Monitor Group - add to description (API doesn't support real groups)
         if 'Monitor Group' in row and pd.notna(row['Monitor Group']):
             group_path = str(row['Monitor Group']).strip()
             if group_path:
-                # Try to create monitor group hierarchy
-                group_id = self.create_monitor_group(group_path)
-                if group_id:
-                    monitor_config['parent'] = group_id
-                    logger.info(f"Assigned monitor '{monitor_name}' to group: {group_path} (ID: {group_id})")
-                else:
-                    # Add group info to description if groups not supported
-                    if description_parts or 'description' in monitor_config:
-                        if 'description' in monitor_config:
-                            monitor_config['description'] += f" | Group: {group_path}"
-                        else:
-                            description_parts.append(f"Group: {group_path}")
-                            monitor_config['description'] = ' | '.join(description_parts)
-                    else:
-                        monitor_config['description'] = f"Group: {group_path}"
+                # Add group information to description since API doesn't support real groups
+                group_info = self.get_group_info(group_path)
+                if group_info:
+                    description_parts.append(group_info)
+                    logger.info(f"Added group info to monitor '{monitor_name}': {group_path}")
+        
+        # Create description
+        if description_parts:
+            monitor_config['description'] = ' | '.join(description_parts)
         
         return monitor_config
     
@@ -652,6 +586,28 @@ def main():
                 print(f"  {status} Row {detail['row']}: {detail['name']} - {detail['message']}")
         
         print("\nImport completed!")
+        
+        # Add manual group setup instructions
+        print("\n" + "="*60)
+        print("MONITOR GROUP SETUP INSTRUCTIONS")
+        print("="*60)
+        print("⚠️  IMPORTANT: Monitor groups cannot be created via API.")
+        print("📋 Please manually create monitor groups in Uptime Kuma web interface:")
+        print("")
+        print("1. Open Uptime Kuma web interface: http://localhost:3000")
+        print("2. Click '+ Add New Monitor'")
+        print("3. Select 'Group' as Monitor Type")
+        print("4. Create the following groups based on your Excel data:")
+        print("")
+        print("   📁 k8s")
+        print("     └── 📁 Openshift")
+        print("         └── 📁 Test")
+        print("")
+        print("5. Move monitors to appropriate groups:")
+        print("   - Look for monitors with 'Group: k8s/Openshift/Test' in description")
+        print("   - Drag and drop them into the 'Test' group")
+        print("")
+        print("💡 Tip: Group information is stored in monitor descriptions for reference.")
         
     except KeyboardInterrupt:
         logger.info("Import cancelled by user")

@@ -655,3 +655,57 @@
 2025-08-07 01:04:44,514 - INFO - Assigned tag 12 to monitor tanka-apps-URLtoIP (ID: 18)
 2025-08-07 01:04:44,514 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 18
 2025-08-07 01:04:44,515 - INFO - Disconnected from Uptime Kuma
+2025-08-07 01:17:25,211 - DEBUG - Starting new HTTP connection (1): localhost:3000
+2025-08-07 01:17:25,218 - DEBUG - http://localhost:3000 "GET /socket.io/?transport=polling&EIO=4&t=1754518645.2100506 HTTP/1.1" 200 118
+2025-08-07 01:17:25,265 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 01:17:25,326 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 01:17:25,537 - INFO - Loaded 0 existing monitors
+2025-08-07 01:17:25,539 - INFO - Loaded 3 existing tags
+2025-08-07 01:17:25,539 - INFO - Starting import from ..\documents\uptime-urls.xlsx
+2025-08-07 01:17:25,664 - INFO - Read 6 rows from ..\documents\uptime-urls.xlsx
+2025-08-07 01:17:25,666 - INFO - Processed URL for tanka-api-URL: https://api.tanka.berkay.test.local (URL) -> https://api.tanka.berkay.test.local:6443
+2025-08-07 01:17:25,666 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URL
+2025-08-07 01:17:25,666 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URL
+2025-08-07 01:17:25,666 - INFO - Added group info to monitor 'tanka-api-URL': k8s/Openshift/Test
+2025-08-07 01:17:26,083 - INFO - Assigned tag 11 to monitor tanka-api-URL (ID: 19)
+2025-08-07 01:17:26,089 - INFO - Assigned tag 12 to monitor tanka-api-URL (ID: 19)
+2025-08-07 01:17:26,089 - INFO - Row 2: Created monitor 'tanka-api-URL' with ID 19
+2025-08-07 01:17:26,089 - INFO - Processed URL for tanka-api-IP: 10.57.250.2 (IP) -> https://10.57.250.2:6443
+2025-08-07 01:17:26,089 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-IP
+2025-08-07 01:17:26,089 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-IP
+2025-08-07 01:17:26,089 - INFO - Added group info to monitor 'tanka-api-IP': k8s/Openshift/Test
+2025-08-07 01:17:26,506 - INFO - Assigned tag 11 to monitor tanka-api-IP (ID: 20)
+2025-08-07 01:17:26,512 - INFO - Assigned tag 12 to monitor tanka-api-IP (ID: 20)
+2025-08-07 01:17:26,512 - INFO - Row 3: Created monitor 'tanka-api-IP' with ID 20
+2025-08-07 01:17:26,600 - INFO - Resolved api.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:17:26,600 - INFO - Processed URL for tanka-api-URLtoIP: https://api.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:6443
+2025-08-07 01:17:26,600 - INFO - Added tag env:test (ID: 11) to monitor tanka-api-URLtoIP
+2025-08-07 01:17:26,600 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-api-URLtoIP
+2025-08-07 01:17:26,600 - INFO - Added group info to monitor 'tanka-api-URLtoIP': k8s/Openshift/Test
+2025-08-07 01:17:27,021 - INFO - Assigned tag 11 to monitor tanka-api-URLtoIP (ID: 21)
+2025-08-07 01:17:27,026 - INFO - Assigned tag 12 to monitor tanka-api-URLtoIP (ID: 21)
+2025-08-07 01:17:27,026 - INFO - Row 4: Created monitor 'tanka-api-URLtoIP' with ID 21
+2025-08-07 01:17:27,026 - INFO - Processed URL for tanka-apps-URL: https://a.apps.tanka.berkay.test.local (URL) -> https://a.apps.tanka.berkay.test.local:443
+2025-08-07 01:17:27,026 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URL
+2025-08-07 01:17:27,026 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URL
+2025-08-07 01:17:27,026 - INFO - Added group info to monitor 'tanka-apps-URL': k8s/Openshift/Test
+2025-08-07 01:17:27,449 - INFO - Assigned tag 11 to monitor tanka-apps-URL (ID: 22)
+2025-08-07 01:17:27,454 - INFO - Assigned tag 12 to monitor tanka-apps-URL (ID: 22)
+2025-08-07 01:17:27,455 - INFO - Row 5: Created monitor 'tanka-apps-URL' with ID 22
+2025-08-07 01:17:27,455 - INFO - Processed URL for tanka-apps-IP: 10.57.250.1 (IP) -> https://10.57.250.1:443
+2025-08-07 01:17:27,455 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-IP
+2025-08-07 01:17:27,455 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-IP
+2025-08-07 01:17:27,455 - INFO - Added group info to monitor 'tanka-apps-IP': k8s/Openshift/Test
+2025-08-07 01:17:27,879 - INFO - Assigned tag 11 to monitor tanka-apps-IP (ID: 23)
+2025-08-07 01:17:27,884 - INFO - Assigned tag 12 to monitor tanka-apps-IP (ID: 23)
+2025-08-07 01:17:27,884 - INFO - Row 6: Created monitor 'tanka-apps-IP' with ID 23
+2025-08-07 01:17:27,976 - INFO - Resolved a.apps.tanka.berkay.test.local to fe80::1 via nslookup
+2025-08-07 01:17:27,976 - INFO - Processed URL for tanka-apps-URLtoIP: https://a.apps.tanka.berkay.test.local (URLtoIP) -> https://fe80::1:443
+2025-08-07 01:17:27,976 - INFO - Added tag env:test (ID: 11) to monitor tanka-apps-URLtoIP
+2025-08-07 01:17:27,976 - INFO - Added tag type:api-openshift (ID: 12) to monitor tanka-apps-URLtoIP
+2025-08-07 01:17:27,976 - INFO - Added group info to monitor 'tanka-apps-URLtoIP': k8s/Openshift/Test
+2025-08-07 01:17:28,402 - INFO - Assigned tag 11 to monitor tanka-apps-URLtoIP (ID: 24)
+2025-08-07 01:17:28,407 - INFO - Assigned tag 12 to monitor tanka-apps-URLtoIP (ID: 24)
+2025-08-07 01:17:28,407 - INFO - Row 7: Created monitor 'tanka-apps-URLtoIP' with ID 24
+2025-08-07 01:17:28,407 - ERROR - Unexpected error: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>
+2025-08-07 01:17:28,408 - INFO - Disconnected from Uptime Kuma

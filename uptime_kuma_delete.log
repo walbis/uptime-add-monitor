@@ -1,0 +1,63 @@
+2025-08-07 02:05:09,455 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:05:09,514 - ERROR - Failed to login: Incorrect username or password.
+2025-08-07 02:05:09,515 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:05:14,267 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:05:14,324 - ERROR - Failed to login: Incorrect username or password.
+2025-08-07 02:05:14,325 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:05:17,843 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:05:17,845 - ERROR - Failed to login: Incorrect username or password.
+2025-08-07 02:05:17,846 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:07:00,365 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:07:00,423 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 02:07:00,423 - INFO - Starting bulk delete operation
+2025-08-07 02:07:00,644 - INFO - Found 4 monitors
+2025-08-07 02:07:00,644 - ERROR - Error during bulk delete operation: EOF when reading a line
+2025-08-07 02:07:00,645 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:07:04,400 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:07:04,456 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 02:07:04,456 - INFO - Starting bulk delete operation
+2025-08-07 02:07:04,677 - INFO - Found 4 monitors
+2025-08-07 02:07:04,880 - INFO - Deleted monitor 'berkay' (ID: 41)
+2025-08-07 02:07:05,082 - INFO - Deleted monitor 'berkay-vip' (ID: 42)
+2025-08-07 02:07:05,285 - INFO - Deleted monitor 'sevda' (ID: 43)
+2025-08-07 02:07:05,488 - INFO - Deleted monitor 'sevda-vip' (ID: 44)
+2025-08-07 02:07:05,489 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:09:59,009 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:09:59,068 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 02:09:59,068 - INFO - Starting bulk delete operation
+2025-08-07 02:09:59,290 - INFO - Found 8 monitors
+2025-08-07 02:09:59,493 - INFO - Deleted monitor 'berkay' (ID: 45)
+2025-08-07 02:09:59,696 - INFO - Deleted monitor 'berkay-vip' (ID: 46)
+2025-08-07 02:09:59,899 - INFO - Deleted monitor 'berkay-api' (ID: 47)
+2025-08-07 02:10:00,102 - INFO - Deleted monitor 'berkay-api-vip' (ID: 48)
+2025-08-07 02:10:00,306 - INFO - Deleted monitor 'sevda' (ID: 49)
+2025-08-07 02:10:00,511 - INFO - Deleted monitor 'sevda-vip' (ID: 50)
+2025-08-07 02:10:00,714 - INFO - Deleted monitor 'sevda-api' (ID: 51)
+2025-08-07 02:10:00,916 - INFO - Deleted monitor 'sevda-api-vip' (ID: 52)
+2025-08-07 02:10:00,917 - INFO - Disconnected from Uptime Kuma
+2025-08-07 02:17:56,100 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 02:17:56,157 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 02:17:56,157 - INFO - Starting bulk delete operation
+2025-08-07 02:17:56,378 - INFO - Found 8 monitors
+2025-08-07 02:17:56,581 - INFO - Deleted monitor 'berkay' (ID: 53)
+2025-08-07 02:17:56,784 - INFO - Deleted monitor 'berkay-vip' (ID: 54)
+2025-08-07 02:17:56,986 - INFO - Deleted monitor 'berkay-api' (ID: 55)
+2025-08-07 02:17:57,188 - INFO - Deleted monitor 'berkay-api-vip' (ID: 56)
+2025-08-07 02:17:57,391 - INFO - Deleted monitor 'sevda' (ID: 57)
+2025-08-07 02:17:57,594 - INFO - Deleted monitor 'sevda-vip' (ID: 58)
+2025-08-07 02:17:57,796 - INFO - Deleted monitor 'sevda-api' (ID: 59)
+2025-08-07 02:17:57,999 - INFO - Deleted monitor 'sevda-api-vip' (ID: 60)
+2025-08-07 02:17:58,000 - INFO - Disconnected from Uptime Kuma
+2025-08-07 09:19:26,074 - INFO - Connected to Uptime Kuma at http://localhost:3000
+2025-08-07 09:19:26,131 - INFO - Successfully logged in to Uptime Kuma
+2025-08-07 09:19:26,131 - INFO - Starting bulk delete operation
+2025-08-07 09:19:26,352 - INFO - Found 8 monitors
+2025-08-07 09:19:26,555 - INFO - Deleted monitor 'berkay' (ID: 61)
+2025-08-07 09:19:26,758 - INFO - Deleted monitor 'berkay-vip' (ID: 62)
+2025-08-07 09:19:26,961 - INFO - Deleted monitor 'berkay-api' (ID: 63)
+2025-08-07 09:19:27,165 - INFO - Deleted monitor 'berkay-api-vip' (ID: 64)
+2025-08-07 09:19:27,368 - INFO - Deleted monitor 'sevda' (ID: 65)
+2025-08-07 09:19:27,570 - INFO - Deleted monitor 'sevda-vip' (ID: 66)
+2025-08-07 09:19:27,773 - INFO - Deleted monitor 'sevda-api' (ID: 67)
+2025-08-07 09:19:27,975 - INFO - Deleted monitor 'sevda-api-vip' (ID: 68)
+2025-08-07 09:19:27,976 - INFO - Disconnected from Uptime Kuma
